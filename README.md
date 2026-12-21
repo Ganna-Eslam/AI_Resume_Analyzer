@@ -159,6 +159,7 @@ AI_Resume_Analyzer/
 └── resume_analyzer.sqbpro   # DB Browser for SQLite project file
 ```
 
+
 **Ganna Eslam Yousry**
 
 [GitHub](https://github.com/Ganna-Eslam) · [LinkedIn](https://www.linkedin.com/in/ganna-eslam)
